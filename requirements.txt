@@ -1,0 +1,11 @@
+# 核心依赖 (Streamlit 平台和网络请求)
+streamlit
+requests
+tqdm
+
+# Google Drive API 依赖 (用于 Fal 脚本)
+google-api-python-client
+google-auth
+
+# 数据处理依赖
+pandas

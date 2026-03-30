@@ -1,0 +1,40 @@
+# 1. 虚拟环境 (Virtual Environment)
+# 忽略整个虚拟环境文件夹，防止提交大量的依赖文件
+venv/
+my_automation_env/
+.env/
+.venv/                    # uv 默认创建的虚拟环境
+
+# 2. Python 编译和缓存文件
+# 忽略 Python 字节码文件和缓存文件夹
+*.pyc
+__pycache__/
+
+# 3. Streamlit 缓存和临时文件
+# 忽略 Streamlit 运行时生成的本地缓存
+.streamlit/
+temp_blender_launch.py
+
+# 4. 自动生成的输出数据 (Generated Output)
+# 忽略运行工作流生成的图片和 3D 模型
+/C:\temp\output/
+*.glb
+*.fbx
+*.obj
+
+# 5. 投票结果文件（避免在项目根目录生成）
+voting_results.json
+voting_results.csv
+result_art/
+
+# 5. 敏感信息和本地配置 (Sensitive Data)
+# 绝对不能提交到 Git 仓库的文件
+# **请根据您的实际文件名修改路径和名称**
+D:\creds.json              # Google Drive 服务账户凭证路径
+*.json                     # 警告: 忽略所有 JSON 文件可能过多，但可以保护凭证
+
+# 6. 操作系统和 IDE 临时文件
+.DS_Store                  # macOS 
+Thumbs.db                  # Windows
+.vscode/                   # VS Code IDE配置
+.idea/                     # PyCharm IDE配置
